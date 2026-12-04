@@ -34,7 +34,7 @@ export default function NavLinks() {
             <span
               aria-hidden
               className={cn(
-                "absolute inset-0 origin-bottom scale-y-0 rounded-full bg-white transition-transform duration-300 ease-[cubic-bezier(0.4,0,0.2,1)] group-focus-within:scale-y-100 group-hover:scale-y-100 motion-reduce:transition-none",
+                "absolute inset-0 origin-bottom scale-y-0 rounded-full bg-white transition-transform duration-300 ease-in-out group-focus-within:scale-y-100 group-hover:scale-y-100 motion-reduce:transition-none",
                 active && "scale-y-100",
               )}
             />
