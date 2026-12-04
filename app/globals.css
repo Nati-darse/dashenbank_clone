@@ -29,6 +29,11 @@
   --color-navy-foreground: var(--navy-foreground);
   --color-hero: var(--hero);
   --color-hero-mid: var(--hero-mid);
+  --color-brand-light: var(--brand-light);
+  --color-brand-mid: var(--brand-mid);
+  --color-brand-dark: var(--brand-dark);
+  --color-surface-tint: var(--surface-tint);
+  --color-glow: var(--glow);
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -40,7 +45,12 @@
 :root {
   --radius: 1rem;
   --background: #f7f7f7;
-  --foreground: #0c162f;
+  --foreground: #141b34;
+  --brand-light: #1752d9;
+  --brand-mid: #00309c;
+  --brand-dark: #012169;
+  --surface-tint: #f6f8ff;
+  --glow: #396bdb;
   --card: #ffffff;
   --card-foreground: #0c162f;
   --popover: #ffffff;

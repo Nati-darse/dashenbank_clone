@@ -6,6 +6,8 @@ import hero from "./backgrounds/030-mountain-pattern-3cdbad3f.webp";
 import mobilebg from "./backgrounds/029-mountain-pattern-e34c36fd.webp";
 import heroScreen from "./appscreens/hero-mockup.webp";
 import faydaLogo from "./logos and icons/fayda-avatar.webp"
+import dashen3d from "./logos and icons/002-decoration-ecommerce.svg";
+import chain from "./logos and icons/001-icon-ecommerce.svg";
 
 import counterbg from "./backgrounds/numbers-bg.png";
 import blog1 from "./blog/blog1.webp";
@@ -50,4 +52,6 @@ export {
   slide3pic,
   slide4pic,
   herophones,
+  chain,
+  dashen3d,
 }
