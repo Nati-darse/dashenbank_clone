@@ -1,6 +1,6 @@
 import Navbar from "@/components/common/navbar/navbar";
 import Hero from "./_components/hero";
-import Fayda from "./_components/fayda";
+// import Fayda from "./_components/fayda";
 
 export default function Landing (){
   return (
@@ -10,7 +10,7 @@ export default function Landing (){
         <Hero/>
       </div>
       <main>
-        <Fayda />
+        {/* <Fayda /> */}
       </main>
     </> 
   )
