@@ -62,6 +62,7 @@
   --muted: #eef2f5;
   --muted-foreground: #5b6477;
   --accent: #e9effb;
+  --title-accent: #5768ff;
   --accent-foreground: #0c162f;
   --destructive: #dc2626;
   --border: #e2e6ee;
@@ -107,4 +108,18 @@
     background: var(--primary);
     color: var(--primary-foreground);
   }
+}
+
+@utility text-gradient-title {
+  background-image: linear-gradient(275.09deg, #ffffff 24.32%, var(--title-accent) 87.53%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-number {
+  background-image: linear-gradient(#ffffff 37.98%, rgb(2 19 108 / 0.7) 89.56%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }

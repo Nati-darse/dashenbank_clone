@@ -18,9 +18,26 @@ import blog5 from "./blog/865baad6071dcad6f497df1ad064ba19bfa56c25-1280x1280.jpg
 import blog6 from "./blog/f76f4c818167ae00cf68082273f5499eb2698383-1280x1280.jpg";
 import herophones from "./appscreens/hero-mockup.webp";
 
+import requestMoney from "./svg/004-icon-div.svg";
+import budgetTracker from "./svg/005-icon-div.svg"
+import chatBanking from "./svg/004-icon-div.svg";
+import mobileTopup from "./svg/004-icon-div.svg";
+import phoneMidnight from "./appscreens/Midnight.webp";
+import microFinance from "./svg/004-icon-div.svg";
+import schedulePayments from "./svg/004-icon-div.svg";
+import sendToOtherBank from "./svg/004-icon-div.svg";
+import sendToWallet from "./svg/004-icon-div.svg";
+import banking from "./svg/012-icon-div.svg";
+import budgeting from "./svg/013-icon-div.svg";
+import eCommerce from "./svg/014-icon-div.svg";
+import inAppChatting from "./svg/015-icon-div.svg";
+import phoneEverything from "./images/009-image.webp";
+ 
+
+import goal from "./svg/016-illustration-ourgoal.svg";
 import man from "./general/man.webp";
-import  girl from "./general/SimplifyLife.webp";
-import people from "./general/connected-people.webp";
+import simplifyLife  from "./general/SimplifyLife.webp";
+import connectedPeople from "./general/connected-people.webp";
 import slide1pic from "./appscreens/scrolable1.webp";
 import slide2pic from "./appscreens/sacrolable2.webp";
 import slide3pic from "./appscreens/scrolable3.webp";
@@ -45,8 +62,8 @@ export {
   faydaLogo,
   counterbg,
   man,
-  girl,
-  people,
+  simplifyLife,
+  connectedPeople,
   slide1pic,
   slide2pic,
   slide3pic,
@@ -54,4 +71,15 @@ export {
   herophones,
   chain,
   dashen3d,
+  budgetTracker,
+  chatBanking,
+  microFinance,
+  mobileTopup,
+  phoneMidnight,
+  requestMoney,
+  schedulePayments,
+  sendToOtherBank,
+  sendToWallet,
+  goal,
+  banking, budgeting, eCommerce, inAppChatting, phoneEverything,
 }
