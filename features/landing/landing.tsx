@@ -5,6 +5,7 @@ import Features from "./_components/features";
 import Counter from "./_components/counter";
 import Goal from "./_components/goal";
 import Showcase from "./_components/showcase";
+import Footer from "@/components/common/footer/footer";
 
 export default function Landing (){
   return (
@@ -19,6 +20,7 @@ export default function Landing (){
         <Counter />
         <Goal />
         <Showcase />
+        <Footer />
       </main>
     </> 
   )

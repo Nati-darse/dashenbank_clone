@@ -13,7 +13,7 @@ const STATS = [
 export default function Counter() {
   return (
     <section
-      id="numbers-section"
+      id="Counter"
       className="relative -mb-2 flex h-screen flex-col items-center justify-center md:h-[80vh] lg:h-screen"
     >
       <Image src={counterbg} alt="" aria-hidden fill sizes="100vw" className="object-cover" />
