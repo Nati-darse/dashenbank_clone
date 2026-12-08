@@ -1,6 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
 import Reveal from "@/components/common/reveal/reveal";
-import { connectedPeople, goal, man, simplifyLife } from "@/public/images";
+import { connectedPeople, man, simplifyLife } from "@/public/images";
+import GoalTarget from "./goal-target";
 
 interface GoalCard {
   title: string;
@@ -12,7 +13,7 @@ interface GoalCard {
 const CARDS: GoalCard[] = [
   {
     title: "Empower Financial Freedom",
-    text: "Dashen Bank Super App brings budgeting, account management, and secure payments together so you can make confident choices about your money without complexity or confusion.",
+    text: " Dashen Bank Super App brings budgeting, account management, and secure payments together so you can make confident choices about your money without complexity or confusion.",
     image: man,
     alt: "Smiling man in a blue sweater with arms crossed",
   },
@@ -38,10 +39,10 @@ export default function Goal() {
         className="absolute left-0 top-1/2 size-96 -translate-y-1/2 rounded-full bg-glow/40 blur-[100px]"
       />
       <div aria-hidden className="absolute bottom-0 right-0 size-96 rounded-full bg-glow/40 blur-[100px]" />
-      <div className="relative flex max-w-6xl flex-col items-center px-4 py-16 text-center text-white">
-        <Reveal className="mb-6">
-          <Image src={goal} alt="" className="size-20" />
-        </Reveal>
+      <div className="relative flex max-w-6xl flex-col items-center px-4 py-8 text-center text-white">
+          <div className="mb-10">
+            <GoalTarget />
+          </div> 
         <Reveal delay={0.05} className="mb-16">
           <h2 className="mb-6 text-4xl font-black uppercase text-gradient-title md:text-6xl">What’s our goal?</h2>
           <p className="mx-auto max-w-2xl text-sm text-white/75 md:text-xl">
@@ -59,7 +60,7 @@ export default function Goal() {
                 />
                 <div className="flex h-full w-full flex-col rounded-3xl bg-white/10 p-6">
                   <h3 className="mb-4 text-center text-lg font-bold uppercase text-white">{card.title}</h3>
-                  <p className="mb-2 flex-grow text-center text-sm leading-relaxed text-white/75">{card.text}</p>
+                  <p className="mb-2 grow text-center text-sm leading-relaxed text-white/75">{card.text}</p>
                   <div className="h-auto w-full overflow-hidden rounded-2xl">
                     <Image
                       src={card.image}

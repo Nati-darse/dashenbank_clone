@@ -10,6 +10,7 @@ import dashen3d from "./logos and icons/002-decoration-ecommerce.svg";
 import chain from "./logos and icons/001-icon-ecommerce.svg";
 
 import counterbg from "./backgrounds/numbers-bg.png";
+import themeBg from "./backgrounds/032-theme-bg.webp"
 import blog1 from "./blog/blog1.webp";
 import blog2 from "./blog/0d4a138b9ef65c89535cd163663d6414f11e34d2-1051x1577.jpg";
 import blog3 from "./blog/1f67060c7b933c3775b892379117d045111840fa-630x453.jpg";
@@ -31,6 +32,7 @@ import banking from "./svg/012-icon-div.svg";
 import budgeting from "./svg/013-icon-div.svg";
 import eCommerce from "./svg/014-icon-div.svg";
 import inAppChatting from "./svg/015-icon-div.svg";
+import chat from "./logos and icons/chat.jpg"
 import phoneEverything from "./images/009-image.webp";
  
 
@@ -61,6 +63,7 @@ export {
   blog6,
   faydaLogo,
   counterbg,
+  themeBg,
   man,
   simplifyLife,
   connectedPeople,
@@ -73,6 +76,7 @@ export {
   dashen3d,
   budgetTracker,
   chatBanking,
+  chat,
   microFinance,
   mobileTopup,
   phoneMidnight,

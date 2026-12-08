@@ -37,7 +37,7 @@ export default function MobileMenu() {
           <SheetDescription className="sr-only">Site navigation and app download links</SheetDescription>
           <Image src={logo1} alt="Dashen Bank Super App" className="size-10" />
         </SheetHeader>
-        <nav aria-label="Mobile" className="relative space-y-1 px-6 py-8">
+        <nav aria-label="Mobile" className="relative space-y-1 px-6 py-2">
           {NAV_ITEMS.map((item, index) => {
             const active = isActivePath(pathname, item.href);
 
