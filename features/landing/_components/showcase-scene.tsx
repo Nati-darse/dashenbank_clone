@@ -45,7 +45,7 @@ export default function ShowcaseScene({
           <div aria-hidden className="absolute inset-0 rounded-3xl bg-black/30" />
         </>
       )}
-      <div aria-hidden className="absolute right-0 top-0 hidden h-full w-1/2 bg-glow/20 blur-3xl md:block" />
+      <div aria-hidden className="absolute right-0 top-0 hidden h-full w-1/2 bg-glow/30 blur-3xl md:block" />
       <div className="relative mx-auto flex w-full max-w-6xl flex-col items-center gap-6 px-2 md:grid md:grid-cols-2 md:gap-0 md:px-6">
         <div className={cn("relative flex justify-center", imageSide === "left" ? "md:order-1" : "md:order-2")}>
           {spotlight && (

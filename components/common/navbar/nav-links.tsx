@@ -24,7 +24,7 @@ export default function NavLinks() {
   return (
     <nav
       aria-label="Main"
-      className="hidden items-center gap-3 rounded-full bg-black/10 px-3 py-3 backdrop-blur-sm xl:flex"
+      className="hidden items-center gap-3 rounded-full bg-black/10 px-3 py-2 backdrop-blur-sm xl:flex"
     >
       {NAV_ITEMS.map((item) => {
         const active = isActivePath(pathname, item.href);
