@@ -1,7 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/common/reveal/reveal";
-import SectionHeader from "@/components/common/section-header/section-header";
+import SectionHeader from "@/components/common/section/section-header";
 import { blog1, blog2, blog3, blog4, blog5, blog6 } from "@/public/images";
 
 interface BlogPost {

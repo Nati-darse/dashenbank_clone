@@ -1,6 +1,6 @@
 import Image, { type StaticImageData } from "next/image";
 import Reveal from "@/components/common/reveal/reveal";
-import SectionHeader from "@/components/common/section-header/section-header";
+import SectionHeader from "@/components/common/section/section-header";
 import { cn } from "@/lib/utils";
 import { banking, budgeting, eCommerce, inAppChatting, phoneEverything } from "@/public/images";
 import FeaturesOrbit from "./features-orbit";
