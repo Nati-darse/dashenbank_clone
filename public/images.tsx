@@ -36,7 +36,6 @@ import chat from "./logos and icons/chat.jpg"
 import phoneEverything from "./images/009-image.webp";
  
 
-import goal from "./svg/016-illustration-ourgoal.svg";
 import man from "./general/man.webp";
 import simplifyLife  from "./general/SimplifyLife.webp";
 import connectedPeople from "./general/connected-people.webp";
@@ -44,6 +43,22 @@ import slide1pic from "./appscreens/scrolable1.webp";
 import slide2pic from "./appscreens/sacrolable2.webp";
 import slide3pic from "./appscreens/scrolable3.webp";
 import slide4pic from "./appscreens/scrolable4.webp";
+
+import featuresPageBg from "./backgrounds/019-feature-bg.webp";
+import miniAppsShowcase from "./backgrounds/010-image.webp";
+import onboardingFayda from "./images/008-image.webp";
+import onboardingPhone from "./appscreens/007-image.webp";
+import onboardingWoman from "./general/009-image.webp";
+import budgetReview from "./general/013-image.webp";
+import budgetSetup from "./general/011-image.webp";
+import budgetTrack from "./general/012-image.webp";
+import ecommercePhone from "./appscreens/014-image.webp";
+import chattingPhone from "./appscreens/015-image.webp";
+import chattingRequest from "./logos and icons/featurespage/028-inline.png";
+import  chattingConversations  from "./logos and icons/featurespage/027-inline.png";
+import  chattingSecure from "./logos and icons/featurespage/026-inline.png";
+import chattingPayments from "./logos and icons/featurespage/025-inline.png";
+import offlineBanking from "./general/image.png";
 
 
 
@@ -55,22 +70,12 @@ export {
   logo2,
   appstore,
   googleplay,
-  blog1,
-  blog2,
-  blog3,
-  blog4,
-  blog5,
-  blog6,
+  blog1, blog2, blog3,blog4,blog5,blog6,
   faydaLogo,
   counterbg,
   themeBg,
-  man,
-  simplifyLife,
-  connectedPeople,
-  slide1pic,
-  slide2pic,
-  slide3pic,
-  slide4pic,
+  man, simplifyLife,connectedPeople,
+  slide1pic,slide2pic,slide3pic,slide4pic,
   herophones,
   chain,
   dashen3d,
@@ -84,6 +89,11 @@ export {
   schedulePayments,
   sendToOtherBank,
   sendToWallet,
-  goal,
+  featuresPageBg,
   banking, budgeting, eCommerce, inAppChatting, phoneEverything,
+  onboardingFayda,onboardingPhone, onboardingWoman,
+  budgetReview, budgetSetup, budgetTrack,
+  ecommercePhone,miniAppsShowcase , chattingPhone,
+  chattingConversations, chattingPayments,  chattingRequest, chattingSecure ,
+  offlineBanking
 }

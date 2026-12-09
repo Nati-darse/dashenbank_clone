@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { Moon, Sun } from "lucide-react";
+import ShowcaseCard from "@/components/common/showcase-card/showcase-card";
+import ThemeChips from "@/components/common/theme-chips/theme-chips";
 import {
   slide1pic,
   slide2pic,
@@ -11,7 +12,6 @@ import {
     chat,
   slide4pic,
 } from "@/public/images";
-import ShowcaseScene from "./showcase-scene";
 
 function Avatars() {
   return (
@@ -22,24 +22,6 @@ function Avatars() {
       <span className="relative flex size-12 shrink-0 overflow-hidden rounded-full border-4 border-white bg-white md:size-16">
         <Image src={logo1} alt="Dashen Bank" className="size-full rounded-full object-contain" />
       </span>
-    </div>
-  );
-}
-function ThemeChips() {
-  return (
-    <div className="mb-6 flex justify-center gap-2 md:mb-8 md:justify-start">
-      {[
-        { label: "Light Mode", icon: Sun, className: "bg-white/50" },
-        { label: "Dark Mode", icon: Moon, className: "bg-white/20" },
-      ].map(({ label, icon: Icon, className }) => (
-        <div
-          key={label}
-          className={`flex flex-col gap-2 rounded-2xl border-b-4 border-white/40 px-4 py-3 text-white backdrop-blur-sm md:px-6 ${className}`}
-        >
-          <Icon className="size-4 md:size-6" aria-hidden />
-          <p className="text-xs text-white/75 md:text-sm">{label}</p>
-        </div>
-      ))}
     </div>
   );
 }
@@ -103,7 +85,7 @@ export default function Showcase() {
             style={{ top: index * 20 }}
             className="flex w-full justify-center md:sticky md:h-screen md:items-center"
           >
-            <ShowcaseScene {...scene} />
+            <ShowcaseCard {...scene} />
           </div>
         ))}
       </div>
