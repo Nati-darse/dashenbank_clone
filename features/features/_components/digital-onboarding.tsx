@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Reveal from "@/components/common/reveal/reveal";
 import { onboardingFayda, onboardingPhone, onboardingWoman } from "@/public/images";
 import SectionIntro from "../../../components/common/section/intro-section";
 
